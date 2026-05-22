@@ -78,7 +78,7 @@ defmodule AppWeb.ToolComponents do
     <pre
       phx-no-curly-interpolation
       class="whitespace-pre-wrap break-words text-sm font-mono leading-relaxed"
-    >{@message}</pre>
+    ><%= @message %></pre>
     """
   end
 
@@ -91,7 +91,7 @@ defmodule AppWeb.ToolComponents do
       <pre
         phx-no-curly-interpolation
         class="whitespace-pre-wrap break-words text-sm font-mono leading-relaxed text-base-content"
-      >{@message}</pre>
+      ><%= @message %></pre>
     </div>
     """
   end
